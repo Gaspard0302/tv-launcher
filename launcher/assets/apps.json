@@ -1,0 +1,33 @@
+[
+  {
+    "Name": "Stremio",
+    "Id": "IkWsFHtOY9.Stremio",
+    "Asset": "card-stremio.svg",
+    "Description": "Movies and series",
+    "Fit": "cover",
+    "Background": "#6944cc",
+    "Width": 640,
+    "Height": 360
+  },
+  {
+    "Name": "Samsung TV Plus",
+    "Id": "HEPsqFNie0.tvplusstandalone",
+    "Asset": "card-tv-plus.svg",
+    "Description": "Live channels",
+    "Fit": "cover",
+    "Background": "#176ed2",
+    "Width": 640,
+    "Height": 360
+  },
+  {
+    "Name": "TV settings",
+    "Id": "org.tizen.menu",
+    "Asset": "glass-button.svg",
+    "Description": "Samsung settings",
+    "Fit": "cover",
+    "Background": "#EEF0F8",
+    "Width": 100,
+    "Height": 112,
+    "Utility": true
+  }
+]

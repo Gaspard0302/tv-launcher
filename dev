@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""Local checks/builds only; never contacts or changes the TV."""
+import argparse
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parent
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("action", choices=["check", "test", "payloads", "build"])
+args = parser.parse_args()
+dotnet = Path(os.environ.get("TV_DOTNET", str(ROOT / ".local/toolchain/dotnet6/dotnet"))).expanduser().resolve()
+if not dotnet.is_file():
+    parser.error("Missing .NET SDK 6.0.428. Restore .local/toolchain/dotnet6 or set TV_DOTNET to that SDK executable.")
+env = {**os.environ, "DOTNET_ROOT": str(dotnet.parent),
+       "DOTNET_CLI_HOME": str(ROOT / ".local/toolchain/dotnet-home"),
+       "XDG_DATA_HOME": str(ROOT / ".local/toolchain/xdg-data"),
+       "DOTNET_CLI_TELEMETRY_OPTOUT": "1", "DOTNET_NOLOGO": "1",
+       "DOTNET_SKIP_FIRST_TIME_EXPERIENCE": "1",
+       "NUGET_PACKAGES": str(ROOT / ".local/toolchain/nuget")}
+def run(*command):
+    subprocess.run(command, cwd=ROOT, env=env, check=True)
+version = subprocess.check_output([str(dotnet), "--version"], cwd=ROOT, env=env, text=True).strip()
+if version != "6.0.428":
+    parser.error("Expected SDK 6.0.428, got " + version)
+if args.action == "check":
+    print("Python", sys.version.split()[0], "| .NET SDK", version)
+    required = [ROOT / ".local/tv-framework" / (n + ".dll") for n in
+                ["Tizen.NUI", "Tizen.Applications.Common", "Tizen.System", "Tizen"]]
+    required += [ROOT / "launcher/assets/apps.local.json", ROOT / ".local/deployment-state.json",
+                 ROOT / ".local/backups/q7f-final-20261025-a.tar.gz"]
+    for path in required:
+        print(("OK " if path.is_file() else "MISSING ") + str(path.relative_to(ROOT)))
+    sys.exit(0 if all(p.is_file() for p in required) else 1)
+elif args.action == "test":
+    run(sys.executable, "-W", "ignore::ResourceWarning", "-m", "unittest", "discover", "-s", "tests")
+    catalog = ROOT / "launcher/assets/apps.local.json"
+    if not catalog.is_file():
+        catalog = ROOT / "launcher/assets/apps.json"
+        print("Note: apps.local.json not found; validating public example apps.json.")
+    home = ROOT / "launcher/assets/home.local.json"
+    if not home.is_file():
+        home = ROOT / "launcher/assets/home.json"
+    run(str(dotnet), "run", "--project", "tests/CatalogTests.csproj", "-p:UseSharedCompilation=false", "--", str(catalog), str(home))
+elif args.action == "payloads":
+    run(sys.executable, "tools/build.py", "payloads", "--dotnet", str(dotnet))
+else:
+    run(sys.executable, "tools/build.py", "launcher", "--dotnet", str(dotnet))

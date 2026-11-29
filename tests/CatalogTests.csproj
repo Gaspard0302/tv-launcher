@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net6.0</TargetFramework>
+    <UseAppHost>false</UseAppHost><EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../launcher/src/AppLibrary.cs" />
+    <Compile Include="../launcher/src/HomeItems.cs" />
+    <Compile Include="../launcher/src/Weather.cs" />
+    <Compile Include="../launcher/src/SettingValues.cs" />
+    <Compile Include="CatalogTests.cs" />
+  </ItemGroup>
+</Project>

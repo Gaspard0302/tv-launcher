@@ -1,0 +1,28 @@
+{
+  "model": "TQ65Q7F3AUXXC",
+  "firmware": "T-RSLFDEUC-0090-1300.9",
+  "status": "final launcher installed; default Home/startup assigned and rollback exercised; Home key/native settings/library verified; power qualification pending",
+  "os": "Tizen 9.0",
+  "kernel": "Linux 5.4.261 armv7l",
+  "runtime": "6.0.9",
+  "max_inline_sdk_bytes": 400,
+  "launcher": {
+    "app_id": "com.samsung.tv.bixby-promotion",
+    "entry_dll": "BixbyPromotion.dll",
+    "owner": "201:0",
+    "smack": "User::Pkg::com.samsung.tv.bixby-promotion::RO"
+  },
+  "preserved_apps": [
+    "HEPsqFNie0.tvplusstandalone",
+    "com.samsung.tv.tvPlusDeeplinker",
+    "IkWsFHtOY9.Stremio",
+    "IkWsFHtOY9.StremioService",
+    "org.tizen.menu",
+    "com.samsung.tv.quicklaunch"
+  ],
+  "tv_plus_favorite_channel": "4002",
+  "groups": {},
+  "stop_markers": [],
+  "preferences": [],
+  "evidence": "../Q7F3_IMPLEMENTATION.md"
+}

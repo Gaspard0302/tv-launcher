@@ -1,0 +1,15 @@
+{
+  "Shortcuts": [
+    {"Id": "continue", "Name": "Continue watching", "Kind": "stremio", "Caption": "Stremio", "Asset": "tile-continue.svg"},
+    {"Id": "football", "Name": "Football", "Kind": "web", "Url": "https://www.example.com/", "Caption": "Live matches", "Asset": "tile-football.svg"},
+    {"Id": "news", "Name": "News channel", "Kind": "app", "AppId": "HEPsqFNie0.tvplusstandalone", "Channel": "4002", "Caption": "TV Plus"}
+  ],
+  "Weather": {"Name": "Paris", "Latitude": 48.8566, "Longitude": 2.3522},
+  "DefaultOrder": [
+    "shortcut:continue",
+    "shortcut:football",
+    "app:IkWsFHtOY9.Stremio",
+    "shortcut:news",
+    "app:org.tizen.menu"
+  ]
+}

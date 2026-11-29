@@ -1,0 +1,79 @@
+{
+  "description": "Wallpapers and logos for Quiet Home, from Wikimedia Commons. tools/fetch_home_art.py downloads them into the ignored launcher/assets/wallpapers/ and logos/. Each file keeps its own license; author and license are recorded in .local/home-art-receipts.json. Stremio title art comes from Stremio's Cinemeta image service by IMDb id.",
+  "wallpapers": [
+    {
+      "file": "File:1 lake louise pano 2019.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Afternoon at Tennfjorden, Raftsundet, Hinnøya, Norway, 2015 September (02).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Afternoon_at_Tennfjorden,_Raftsundet,_Hinn%C3%B8ya,_Norway,_2015_September_(02).jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Flatirons Sunrise.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:2011-08-01 10-31-42 Switzerland Segl-Maria.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2011-08-01_10-31-42_Switzerland_Segl-Maria.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:2015 Spullersee im Lechquellengebirge.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2015_Spullersee_im_Lechquellengebirge.jpg",
+      "license": "CC BY-SA 3.0 at"
+    },
+    {
+      "file": "File:Foggy Reflections - Loch Tummel.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Foggy_Reflections_-_Loch_Tummel.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Baumsilhouetten am Uetliberg mit Novembernebel und Sonnenstrahlen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Baumsilhouetten_am_Uetliberg_mit_Novembernebel_und_Sonnenstrahlen.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Mount Shasta, Lake Siskiyou, SW view.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "File:Cirrus front over Austnesfjorden, Austvågøya, Lofoten, Norway, 2015 April.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cirrus_front_over_Austnesfjorden,_Austv%C3%A5g%C3%B8ya,_Lofoten,_Norway,_2015_April.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "File:Lonely house on the coast near Eiði - Faroe Islands (50413406426).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lonely_house_on_the_coast_near_Ei%C3%B0i_-_Faroe_Islands_(50413406426).jpg",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "File:Padar Island, Komodo National Park, Indonesia, 20250822 0929 2659.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Padar_Island,_Komodo_National_Park,_Indonesia,_20250822_0929_2659.jpg",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "File:2019 - Parc national des Pyrenees - Vallée de Gavarnie.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2019_-_Parc_national_des_Pyrenees_-_Vall%C3%A9e_de_Gavarnie.jpg",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "logos": [
+    {
+      "file": "File:BFMTV 2025.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:BFMTV_2025.svg",
+      "asset": "logos/bfmtv.png",
+      "width": 520
+    },
+    {
+      "file": "File:Sky News 2026.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sky_News_2026.svg",
+      "asset": "logos/skynews.png",
+      "width": 520
+    }
+  ]
+}
